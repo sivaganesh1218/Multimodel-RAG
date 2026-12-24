@@ -1,22 +1,33 @@
 from pathlib import Path
 
 from dotenv import load_dotenv
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-# langchain-openai reads OPENAI_API_KEY from os.environ, but pydantic-settings
-# does NOT export .env values to os.environ. load_dotenv() does, so we keep it.
 load_dotenv()
 
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    openai_api_key: str                      # required: app refuses to start without it
+    openai_api_key: str
     llm_model: str = "gpt-4o-mini"
     embed_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     data_dir: str = "data"
     log_level: str = "INFO"
     max_upload_mb: int = 25
+
+    # Chunking / retrieval (Stage 2)
+    chunk_size: int = 1000
+    chunk_overlap: int = 150
+    default_top_k: int = 5
+    max_top_k: int = 20
+
+    @model_validator(mode="after")
+    def _check_chunking(self):
+        if self.chunk_overlap >= self.chunk_size:
+            raise ValueError("CHUNK_OVERLAP must be smaller than CHUNK_SIZE")
+        return self
 
     @property
     def upload_dir(self) -> str:
@@ -40,7 +51,7 @@ settings = Settings()
 for _d in (settings.upload_dir, settings.image_dir, settings.chroma_dir):
     Path(_d).mkdir(parents=True, exist_ok=True)
 
-# ---- Backward-compatible names so existing modules keep working ----
+# Backward-compatible names
 LLM_MODEL = settings.llm_model
 EMBED_MODEL = settings.embed_model
 DATA_DIR = settings.data_dir

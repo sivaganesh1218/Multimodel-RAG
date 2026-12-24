@@ -21,3 +21,7 @@ class DocumentNotFoundError(AppError):
 
 class IngestionError(AppError):
     status_code = 500
+
+class LLMError(AppError):
+    """The upstream LLM provider failed (timeout, rate limit, etc.)."""
+    status_code = 502   # 502 Bad Gateway = "an upstream service failed"
