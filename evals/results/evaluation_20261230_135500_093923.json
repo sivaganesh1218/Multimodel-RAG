@@ -1,0 +1,131 @@
+{
+  "dataset_name": "Multimodal RAG Evaluation Dataset",
+  "dataset_version": "1.0",
+  "document": "multi_page_learning_sample.pdf",
+  "doc_id": "ee975019dd97",
+  "top_k": 5,
+  "timestamp": "2026-12-30T13:55:00.092923",
+  "summary": {
+    "total_cases": 1,
+    "successful_requests": 1,
+    "failed_requests": 0,
+    "request_success_rate": 1.0,
+    "answerable_cases_evaluated": 1,
+    "unanswerable_cases_evaluated": 0,
+    "quality_metrics": {
+      "average_keyword_coverage": 1.0,
+      "hit_rate_at_k": 1.0,
+      "page_recall_at_k": 1.0,
+      "mrr": 1.0,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "rejection_accuracy": 1.0,
+      "unanswerable_rejection_rate": null,
+      "false_rejection_rate": 0.0
+    },
+    "performance_metrics": {
+      "client_latency": {
+        "average_ms": 21376.51,
+        "p50_ms": 21376.51,
+        "p95_ms": 21376.51,
+        "min_ms": 21376.51,
+        "max_ms": 21376.51
+      },
+      "server_latency": {
+        "average_ms": 21342.0,
+        "p50_ms": 21342.0,
+        "p95_ms": 21342.0,
+        "min_ms": 21342.0,
+        "max_ms": 21342.0
+      },
+      "total_evaluation_seconds": 21.38,
+      "throughput_rps": 0.0468
+    }
+  },
+  "test_results": [
+    {
+      "id": "Q001",
+      "category": "text",
+      "question": "What is lifelong learning?",
+      "expected_answer": "Continuing to gain knowledge and skills throughout life.",
+      "actual_answer": "Lifelong learning means continuing to gain knowledge and skills throughout life. It can happen through formal education, online courses, reading, practical experience, discussions, and independent study.",
+      "answerable": true,
+      "expected_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        3,
+        2,
+        6
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 249.3,
+        "retrieval_ms": 9.8,
+        "llm_ms": 20975.0,
+        "total_ms": 21342.0
+      },
+      "client_latency_ms": 21376.51,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.7664,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.6464,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4919,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4715,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.4353,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        }
+      ],
+      "status": "success"
+    }
+  ]
+}

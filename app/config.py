@@ -11,6 +11,9 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     openai_api_key: str
+    ollama_model: str = "qwen2.5:1.5b"
+    ollama_base_url: str = "http://localhost:11434"
+    vision_model: str = "moondream"
     llm_model: str = "gpt-4o-mini"
     embed_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     data_dir: str = "data"
@@ -22,6 +25,7 @@ class Settings(BaseSettings):
     chunk_overlap: int = 150
     default_top_k: int = 5
     max_top_k: int = 20
+    min_similarity: float = 0.20
 
     @model_validator(mode="after")
     def _check_chunking(self):

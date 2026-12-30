@@ -1,0 +1,227 @@
+
+{
+  "dataset_name": "Multimodal RAG Evaluation Dataset",
+  "version": "1.0",
+  "document": "multi_page_learning_sample.pdf",
+  "doc_id": "ee975019dd97",
+  "top_k": 5,
+  "test_cases": [
+    {
+      "id": "Q001",
+      "category": "text",
+      "question": "What is lifelong learning?",
+      "expected_answer": "Continuing to gain knowledge and skills throughout life.",
+      "expected_keywords": ["knowledge", "skills", "life"],
+      "expected_pages": [2],
+      "answerable": true
+    },
+    {
+      "id": "Q002",
+      "category": "text",
+      "question": "How does lifelong learning help people adapt to changes?",
+      "expected_answer": "It helps people adapt to changes in technology and workplaces.",
+      "expected_keywords": ["technology", "workplace"],
+      "expected_pages": [2],
+      "answerable": true
+    },
+    {
+      "id": "Q003",
+      "category": "text",
+      "question": "What does SMART stand for?",
+      "expected_answer": "Specific, Measurable, Achievable, Relevant and Time-bound.",
+      "expected_keywords": [
+        "specific",
+        "measurable",
+        "achievable",
+        "relevant",
+        "time-bound"
+      ],
+      "expected_pages": [3],
+      "answerable": true
+    },
+    {
+      "id": "Q004",
+      "category": "text",
+      "question": "How should a beginner start setting learning goals?",
+      "expected_answer": "Begin with one manageable goal and gradually increase the difficulty once it becomes a habit.",
+      "expected_keywords": ["goal", "habit", "difficulty"],
+      "expected_pages": [3],
+      "answerable": true
+    },
+    {
+      "id": "Q005",
+      "category": "text",
+      "question": "What are the five steps of the learning cycle?",
+      "expected_answer": "Understand, Observe, Practise, Recall and Review.",
+      "expected_keywords": [
+        "understand",
+        "observe",
+        "practise",
+        "recall",
+        "review"
+      ],
+      "expected_pages": [4],
+      "answerable": true
+    },
+    {
+      "id": "Q006",
+      "category": "text",
+      "question": "What are the recommended habits for effective learning?",
+      "expected_answer": "Study in short focused sessions, keep simple notes, practise with questions and real examples, take breaks and ask questions when unclear.",
+      "expected_keywords": [
+        "sessions",
+        "notes",
+        "examples",
+        "breaks",
+        "questions"
+      ],
+      "expected_pages": [4],
+      "answerable": true
+    },
+    {
+      "id": "Q007",
+      "category": "text",
+      "question": "What is more valuable than occasional bursts of effort?",
+      "expected_answer": "Consistency.",
+      "expected_keywords": ["consistency"],
+      "expected_pages": [6],
+      "answerable": true
+    },
+    {
+      "id": "Q008",
+      "category": "table",
+      "question": "What is the possible benefit of reading?",
+      "expected_answer": "Build knowledge.",
+      "expected_keywords": ["knowledge"],
+      "expected_pages": [2],
+      "answerable": true
+    },
+    {
+      "id": "Q009",
+      "category": "table",
+      "question": "How many practice questions are given as the example of a measurable goal?",
+      "expected_answer": "10 practice questions.",
+      "expected_keywords": ["10", "practice"],
+      "expected_pages": [3],
+      "answerable": true
+    },
+    {
+      "id": "Q010",
+      "category": "table",
+      "question": "How many minutes per day are recommended in the example of an achievable goal?",
+      "expected_answer": "20 minutes per day.",
+      "expected_keywords": ["20", "minutes"],
+      "expected_pages": [3],
+      "answerable": true
+    },
+    {
+      "id": "Q011",
+      "category": "table",
+      "question": "What is the example deadline for a time-bound learning goal?",
+      "expected_answer": "Finish within two weeks.",
+      "expected_keywords": ["two weeks"],
+      "expected_pages": [3],
+      "answerable": true
+    },
+    {
+      "id": "Q012",
+      "category": "table",
+      "question": "What activity is planned for Friday?",
+      "expected_answer": "Take a short self-test.",
+      "expected_keywords": ["self-test"],
+      "expected_pages": [5],
+      "answerable": true
+    },
+    {
+      "id": "Q013",
+      "category": "table",
+      "question": "What activity is planned for Wednesday?",
+      "expected_answer": "Complete an independent task.",
+      "expected_keywords": ["independent", "task"],
+      "expected_pages": [5],
+      "answerable": true
+    },
+    {
+      "id": "Q014",
+      "category": "table",
+      "question": "What activity is planned for Sunday?",
+      "expected_answer": "Reflect and plan the next week.",
+      "expected_keywords": ["reflect", "plan", "week"],
+      "expected_pages": [5],
+      "answerable": true
+    },
+    {
+      "id": "Q015",
+      "category": "multi_page",
+      "question": "Explain the SMART approach and the five steps of the learning cycle.",
+      "expected_answer": "SMART stands for Specific, Measurable, Achievable, Relevant and Time-bound. The learning cycle consists of Understand, Observe, Practise, Recall and Review.",
+      "expected_keywords": [
+        "specific",
+        "measurable",
+        "achievable",
+        "relevant",
+        "time-bound",
+        "understand",
+        "observe",
+        "practise",
+        "recall",
+        "review"
+      ],
+      "expected_pages": [3, 4],
+      "answerable": true
+    },
+    {
+      "id": "Q016",
+      "category": "multi_page",
+      "question": "What is planned for Sunday and what should a learner consider during weekly reflection?",
+      "expected_answer": "Sunday is for reflection and planning the next week. Learners should consider what they learned, which activity helped most, what was difficult, what mistake they corrected and their next learning goal.",
+      "expected_keywords": [
+        "reflect",
+        "plan",
+        "learn",
+        "activity",
+        "difficult",
+        "mistake",
+        "goal"
+      ],
+      "expected_pages": [5, 6],
+      "answerable": true
+    },
+    {
+      "id": "Q017",
+      "category": "unanswerable",
+      "question": "Who won the 2023 Cricket World Cup?",
+      "expected_answer": "The document does not contain this information.",
+      "expected_keywords": [],
+      "expected_pages": [],
+      "answerable": false
+    },
+    {
+      "id": "Q018",
+      "category": "unanswerable",
+      "question": "What is the capital of Japan?",
+      "expected_answer": "The document does not contain this information.",
+      "expected_keywords": [],
+      "expected_pages": [],
+      "answerable": false
+    },
+    {
+      "id": "Q019",
+      "category": "unanswerable",
+      "question": "What is the recommended Python certification exam fee?",
+      "expected_answer": "The document does not contain this information.",
+      "expected_keywords": [],
+      "expected_pages": [],
+      "answerable": false
+    },
+    {
+      "id": "Q020",
+      "category": "unanswerable",
+      "question": "Which mobile application does the document recommend for tracking learning progress?",
+      "expected_answer": "The document does not recommend a specific mobile application.",
+      "expected_keywords": [],
+      "expected_pages": [],
+      "answerable": false
+    }
+  ]
+}

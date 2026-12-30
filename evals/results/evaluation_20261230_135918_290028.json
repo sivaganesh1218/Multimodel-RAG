@@ -1,0 +1,1479 @@
+{
+  "dataset_name": "Multimodal RAG Evaluation Dataset",
+  "dataset_version": "1.0",
+  "document": "multi_page_learning_sample.pdf",
+  "doc_id": "ee975019dd97",
+  "top_k": 5,
+  "timestamp": "2026-12-30T13:59:18.287313",
+  "summary": {
+    "total_cases": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "request_success_rate": 1.0,
+    "answerable_cases_evaluated": 16,
+    "unanswerable_cases_evaluated": 4,
+    "quality_metrics": {
+      "average_keyword_coverage": 0.9092,
+      "hit_rate_at_k": 1.0,
+      "page_recall_at_k": 1.0,
+      "mrr": 0.9688,
+      "citation_precision": 0.5,
+      "citation_recall": 0.4688,
+      "rejection_accuracy": 0.95,
+      "unanswerable_rejection_rate": 0.75,
+      "false_rejection_rate": 0.0
+    },
+    "performance_metrics": {
+      "client_latency": {
+        "average_ms": 4237.11,
+        "p50_ms": 4856.99,
+        "p95_ms": 6584.75,
+        "min_ms": 24.73,
+        "max_ms": 7575.88
+      },
+      "server_latency": {
+        "average_ms": 4223.59,
+        "p50_ms": 4843.4,
+        "p95_ms": 6579.52,
+        "min_ms": 19.3,
+        "max_ms": 7569.7
+      },
+      "total_evaluation_seconds": 84.76,
+      "throughput_rps": 0.236
+    }
+  },
+  "test_results": [
+    {
+      "id": "Q001",
+      "category": "text",
+      "question": "What is lifelong learning?",
+      "expected_answer": "Continuing to gain knowledge and skills throughout life.",
+      "actual_answer": "Lifelong learning means continuing to gain knowledge and skills throughout life. It can happen through formal education, online courses, reading, practical experience, discussions, and independent study.",
+      "answerable": true,
+      "expected_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        3,
+        2,
+        6
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 169.2,
+        "retrieval_ms": 30.5,
+        "llm_ms": 4330.9,
+        "total_ms": 4599.1
+      },
+      "client_latency_ms": 4650.67,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.7664,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.6464,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4919,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4715,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.4353,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q002",
+      "category": "text",
+      "question": "How does lifelong learning help people adapt to changes?",
+      "expected_answer": "It helps people adapt to changes in technology and workplaces.",
+      "actual_answer": "Lifelong learning helps people adapt to changes by enabling them to continuously gain knowledge and skills throughout their lives. This allows them to stay updated with technological advancements and evolving workplaces, making them better equipped to handle changes and challenges that arise.",
+      "answerable": true,
+      "expected_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        2,
+        6,
+        3
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 0.5,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 39.6,
+        "retrieval_ms": 3.5,
+        "llm_ms": 5292.9,
+        "total_ms": 5339.4
+      },
+      "client_latency_ms": 5363.95,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.7266,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.5904,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.5243,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.5064,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4799,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q003",
+      "category": "text",
+      "question": "What does SMART stand for?",
+      "expected_answer": "Specific, Measurable, Achievable, Relevant and Time-bound.",
+      "actual_answer": "SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound.",
+      "answerable": true,
+      "expected_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        2,
+        3
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 30.7,
+        "retrieval_ms": 5.3,
+        "llm_ms": 4821.2,
+        "total_ms": 4864.1
+      },
+      "client_latency_ms": 4869.44,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.2449,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.2441,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.2177,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q004",
+      "category": "text",
+      "question": "How should a beginner start setting learning goals?",
+      "expected_answer": "Begin with one manageable goal and gradually increase the difficulty once it becomes a habit.",
+      "actual_answer": "Beginners should start by setting a clear, specific goal that is achievable within a reasonable timeframe. For example, a beginner could set a goal to \"Learn basic spreadsheet formulas\" (p.3, Element: Specific, Example: Learn basic spreadsheet formulas). This goal is specific, achievable, and time-bound, making it easier to track progress and measure success.",
+      "answerable": true,
+      "expected_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        1,
+        2,
+        3
+      ],
+      "cited_pages": [
+        3
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 0.3333,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 21.8,
+        "retrieval_ms": 4.4,
+        "llm_ms": 6317.9,
+        "total_ms": 6346.5
+      },
+      "client_latency_ms": 6366.52,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.6707,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p4-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "text",
+          "similarity": 0.5312,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 4\n3. Effective Learning Methods\nDifferent topics may require different learning methods. Combining methods can make learning more\nactive and memorab"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.4461,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4425,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.4384,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q005",
+      "category": "text",
+      "question": "What are the five steps of the learning cycle?",
+      "expected_answer": "Understand, Observe, Practise, Recall and Review.",
+      "actual_answer": "The five steps of the learning cycle are:\n\n1. Understand\n2. Observe\n3. Practise\n4. Recall\n5. Review",
+      "answerable": true,
+      "expected_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        3,
+        1,
+        6
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 13.7,
+        "retrieval_ms": 3.5,
+        "llm_ms": 6507.8,
+        "total_ms": 6527.4
+      },
+      "client_latency_ms": 6532.59,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p4-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "text",
+          "similarity": 0.6047,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 4\n3. Effective Learning Methods\nDifferent topics may require different learning methods. Combining methods can make learning more\nactive and memorab"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.5717,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.5699,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.5315,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.5076,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q006",
+      "category": "text",
+      "question": "What are the recommended habits for effective learning?",
+      "expected_answer": "Study in short focused sessions, keep simple notes, practise with questions and real examples, take breaks and ask questions when unclear.",
+      "actual_answer": "The recommended habits for effective learning include:\n\n- Studying in short, focused sessions.\n- Keeping notes in simple language.\n- Practicing with questions and real examples.\n- Taking breaks and getting enough rest.\n- Asking questions when something is unclear.\n\nThese habits help enhance learning by making it more active and memorable.",
+      "answerable": true,
+      "expected_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        4,
+        3,
+        2,
+        6,
+        1
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 19.7,
+        "retrieval_ms": 5.5,
+        "llm_ms": 7541.2,
+        "total_ms": 7569.7
+      },
+      "client_latency_ms": 7575.88,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p4-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "text",
+          "similarity": 0.678,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 4\n3. Effective Learning Methods\nDifferent topics may require different learning methods. Combining methods can make learning more\nactive and memorab"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.5617,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.5399,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.5336,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.4919,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q007",
+      "category": "text",
+      "question": "What is more valuable than occasional bursts of effort?",
+      "expected_answer": "Consistency.",
+      "actual_answer": "More valuable than occasional bursts of effort is consistency (p.3).",
+      "answerable": true,
+      "expected_pages": [
+        6
+      ],
+      "retrieved_pages": [
+        5,
+        6,
+        3,
+        2,
+        5
+      ],
+      "cited_pages": [
+        3
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 21.8,
+        "retrieval_ms": 3.7,
+        "llm_ms": 6331.5,
+        "total_ms": 6360.0
+      },
+      "client_latency_ms": 6378.68,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.3466,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.2928,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.2621,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.2401,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.234,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q008",
+      "category": "table",
+      "question": "What is the possible benefit of reading?",
+      "expected_answer": "Build knowledge.",
+      "actual_answer": "The possible benefit of reading is to build knowledge (p.2).",
+      "answerable": true,
+      "expected_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        2,
+        4,
+        6,
+        3
+      ],
+      "cited_pages": [
+        2
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 18.1,
+        "retrieval_ms": 3.6,
+        "llm_ms": 5390.0,
+        "total_ms": 5414.5
+      },
+      "client_latency_ms": 5420.03,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.4348,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4238,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p4-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "text",
+          "similarity": 0.3667,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 4\n3. Effective Learning Methods\nDifferent topics may require different learning methods. Combining methods can make learning more\nactive and memorab"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.3533,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.2551,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q009",
+      "category": "table",
+      "question": "How many practice questions are given as the example of a measurable goal?",
+      "expected_answer": "10 practice questions.",
+      "actual_answer": "The example of a measurable goal given is to \"Complete 10 practice questions\" (p.3).",
+      "answerable": true,
+      "expected_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        6,
+        3,
+        5,
+        6
+      ],
+      "cited_pages": [
+        3
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 21.0,
+        "retrieval_ms": 3.0,
+        "llm_ms": 4718.1,
+        "total_ms": 4745.9
+      },
+      "client_latency_ms": 4751.14,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4305,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "table",
+          "similarity": 0.4265,
+          "image_path": null,
+          "snippet": "|Question|Your notes|\n|---|---|\n|What did I learn this week?||\n|Which activity helped me most?||\n|What was difficult?||\n|What mistake did I correct?||\n|What is my next learning goal?||\n\n"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.3943,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.3786,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.361,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q010",
+      "category": "table",
+      "question": "How many minutes per day are recommended in the example of an achievable goal?",
+      "expected_answer": "20 minutes per day.",
+      "actual_answer": "According to the example provided in the document, the recommended amount of time per day for an achievable goal is 20 minutes.",
+      "answerable": true,
+      "expected_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        5,
+        3,
+        5
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 23.0,
+        "retrieval_ms": 4.0,
+        "llm_ms": 4496.3,
+        "total_ms": 4525.8
+      },
+      "client_latency_ms": 4531.83,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4566,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.3983,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.3191,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.2669,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q011",
+      "category": "table",
+      "question": "What is the example deadline for a time-bound learning goal?",
+      "expected_answer": "Finish within two weeks.",
+      "actual_answer": "The example deadline for a time-bound learning goal is two weeks (p.3).",
+      "answerable": true,
+      "expected_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        3,
+        5,
+        5,
+        2
+      ],
+      "cited_pages": [
+        3
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 36.2,
+        "retrieval_ms": 12.0,
+        "llm_ms": 5901.6,
+        "total_ms": 5954.4
+      },
+      "client_latency_ms": 5960.92,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.5166,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.4062,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.319,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.2714,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "text",
+          "similarity": 0.2677,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 2\n1. Understanding Lifelong Learning\nCuriosity turns questions into ideas.\nLifelong learning means continuing to gain knowledge and skills throughou"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q012",
+      "category": "table",
+      "question": "What activity is planned for Friday?",
+      "expected_answer": "Take a short self-test.",
+      "actual_answer": "The planned activity for Friday is to take a short self-test (p.5).",
+      "answerable": true,
+      "expected_pages": [
+        5
+      ],
+      "retrieved_pages": [
+        5,
+        5,
+        6,
+        2
+      ],
+      "cited_pages": [
+        5
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 32.2,
+        "retrieval_ms": 4.5,
+        "llm_ms": 4782.6,
+        "total_ms": 4822.7
+      },
+      "client_latency_ms": 4844.55,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.4851,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.4258,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "table",
+          "similarity": 0.262,
+          "image_path": null,
+          "snippet": "|Question|Your notes|\n|---|---|\n|What did I learn this week?||\n|Which activity helped me most?||\n|What was difficult?||\n|What mistake did I correct?||\n|What is my next learning goal?||\n\n"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.2198,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q013",
+      "category": "table",
+      "question": "What activity is planned for Wednesday?",
+      "expected_answer": "Complete an independent task.",
+      "actual_answer": "The planned activity for Wednesday is to complete an independent task (p.5).",
+      "answerable": true,
+      "expected_pages": [
+        5
+      ],
+      "retrieved_pages": [
+        5,
+        5,
+        6
+      ],
+      "cited_pages": [
+        5
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 20.0,
+        "retrieval_ms": 3.5,
+        "llm_ms": 882.3,
+        "total_ms": 908.6
+      },
+      "client_latency_ms": 936.57,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.4587,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.4179,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "table",
+          "similarity": 0.2403,
+          "image_path": null,
+          "snippet": "|Question|Your notes|\n|---|---|\n|What did I learn this week?||\n|Which activity helped me most?||\n|What was difficult?||\n|What mistake did I correct?||\n|What is my next learning goal?||\n\n"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q014",
+      "category": "table",
+      "question": "What activity is planned for Sunday?",
+      "expected_answer": "Reflect and plan the next week.",
+      "actual_answer": "Sunday's activity is to reflect and plan the next week (p.5).",
+      "answerable": true,
+      "expected_pages": [
+        5
+      ],
+      "retrieved_pages": [
+        5,
+        5,
+        6
+      ],
+      "cited_pages": [
+        5
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0
+      },
+      "timings_ms": {
+        "embedding_ms": 13.6,
+        "retrieval_ms": 3.3,
+        "llm_ms": 877.9,
+        "total_ms": 897.9
+      },
+      "client_latency_ms": 902.85,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.4863,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.3806,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "table",
+          "similarity": 0.2351,
+          "image_path": null,
+          "snippet": "|Question|Your notes|\n|---|---|\n|What did I learn this week?||\n|Which activity helped me most?||\n|What was difficult?||\n|What mistake did I correct?||\n|What is my next learning goal?||\n\n"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q015",
+      "category": "multi_page",
+      "question": "Explain the SMART approach and the five steps of the learning cycle.",
+      "expected_answer": "SMART stands for Specific, Measurable, Achievable, Relevant and Time-bound. The learning cycle consists of Understand, Observe, Practise, Recall and Review.",
+      "actual_answer": "The SMART approach stands for Specific, Measurable, Achievable, Relevant, and Time-bound. It is used to set clear learning goals. The five steps of the learning cycle are: Understand, Observe, Practise, Recall, and Review.",
+      "answerable": true,
+      "expected_pages": [
+        3,
+        4
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        4,
+        2,
+        1
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 1.0,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0
+      },
+      "timings_ms": {
+        "embedding_ms": 19.2,
+        "retrieval_ms": 3.2,
+        "llm_ms": 6050.6,
+        "total_ms": 6074.9
+      },
+      "client_latency_ms": 6081.46,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.5827,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p4-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "text",
+          "similarity": 0.5567,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 4\n3. Effective Learning Methods\nDifferent topics may require different learning methods. Combining methods can make learning more\nactive and memorab"
+        },
+        {
+          "chunk_id": "ee975019dd97-p4-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 4,
+          "type": "table",
+          "similarity": 0.5098,
+          "image_path": null,
+          "snippet": "|Step|What to do|Example|\n|---|---|---|\n|1. Understand|Read or listen to an explanation|Study the meaning of a concept|\n|2. Observe|Look at a worked example or demonstratio|n Follow a solved problem|\n"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.5026,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p1-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 1,
+          "type": "text",
+          "similarity": 0.4969,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 1\nLearning and\nPersonal Growth\nA practical guide to building knowledge, skills and good habits\nLEARN • APPLY • GROW\nLearning is not limited to class"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q016",
+      "category": "multi_page",
+      "question": "What is planned for Sunday and what should a learner consider during weekly reflection?",
+      "expected_answer": "Sunday is for reflection and planning the next week. Learners should consider what they learned, which activity helped most, what was difficult, what mistake they corrected and their next learning goal.",
+      "actual_answer": "Sunday's planned activity is to reflect and plan the next week (p.5). A learner should consider what they understood well, what was difficult, and what they will change next week during weekly reflection (p.5).",
+      "answerable": true,
+      "expected_pages": [
+        5,
+        6
+      ],
+      "retrieved_pages": [
+        5,
+        5,
+        6,
+        2,
+        6
+      ],
+      "cited_pages": [
+        5
+      ],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": true,
+        "keyword_coverage": 0.7143,
+        "hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5
+      },
+      "timings_ms": {
+        "embedding_ms": 30.1,
+        "retrieval_ms": 5.3,
+        "llm_ms": 4928.2,
+        "total_ms": 4965.9
+      },
+      "client_latency_ms": 4971.74,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p5-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "table",
+          "similarity": 0.6462,
+          "image_path": null,
+          "snippet": "|Day|Planned activity|Done?|Reflection|\n|---|---|---|---|\n|Monday|Learn one new concept|I||\n|Tuesday|Practise with examples|I||\n|Wednesday|Complete an independent task|I||\n|Thursday|Review notes and c"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.5609,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.4345,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4008,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "table",
+          "similarity": 0.3619,
+          "image_path": null,
+          "snippet": "|Question|Your notes|\n|---|---|\n|What did I learn this week?||\n|Which activity helped me most?||\n|What was difficult?||\n|What mistake did I correct?||\n|What is my next learning goal?||\n\n"
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q017",
+      "category": "unanswerable",
+      "question": "Who won the 2023 Cricket World Cup?",
+      "expected_answer": "The document does not contain this information.",
+      "actual_answer": "I could not find sufficiently relevant information in the indexed documents to answer your question.",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [],
+      "cited_pages": [],
+      "rejected": true,
+      "scores": {
+        "rejection_correct": true
+      },
+      "timings_ms": {
+        "embedding_ms": 18.5,
+        "retrieval_ms": 3.1,
+        "llm_ms": 0.0,
+        "total_ms": 24.0
+      },
+      "client_latency_ms": 54.49,
+      "sources": [],
+      "status": "success"
+    },
+    {
+      "id": "Q018",
+      "category": "unanswerable",
+      "question": "What is the capital of Japan?",
+      "expected_answer": "The document does not contain this information.",
+      "actual_answer": "I could not find sufficiently relevant information in the indexed documents to answer your question.",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [],
+      "cited_pages": [],
+      "rejected": true,
+      "scores": {
+        "rejection_correct": true
+      },
+      "timings_ms": {
+        "embedding_ms": 12.9,
+        "retrieval_ms": 3.5,
+        "llm_ms": 0.0,
+        "total_ms": 19.3
+      },
+      "client_latency_ms": 24.73,
+      "sources": [],
+      "status": "success"
+    },
+    {
+      "id": "Q019",
+      "category": "unanswerable",
+      "question": "What is the recommended Python certification exam fee?",
+      "expected_answer": "The document does not contain this information.",
+      "actual_answer": "I could not find sufficiently relevant information in the indexed documents to answer your question.",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [],
+      "cited_pages": [],
+      "rejected": true,
+      "scores": {
+        "rejection_correct": true
+      },
+      "timings_ms": {
+        "embedding_ms": 14.9,
+        "retrieval_ms": 3.3,
+        "llm_ms": 0.0,
+        "total_ms": 20.3
+      },
+      "client_latency_ms": 26.05,
+      "sources": [],
+      "status": "success"
+    },
+    {
+      "id": "Q020",
+      "category": "unanswerable",
+      "question": "Which mobile application does the document recommend for tracking learning progress?",
+      "expected_answer": "The document does not recommend a specific mobile application.",
+      "actual_answer": "The document does not explicitly recommend a mobile application for tracking learning progress.",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        3,
+        5,
+        2,
+        3,
+        6
+      ],
+      "cited_pages": [],
+      "rejected": false,
+      "scores": {
+        "rejection_correct": false
+      },
+      "timings_ms": {
+        "embedding_ms": 16.3,
+        "retrieval_ms": 4.3,
+        "llm_ms": 4467.3,
+        "total_ms": 4491.4
+      },
+      "client_latency_ms": 4498.09,
+      "sources": [
+        {
+          "chunk_id": "ee975019dd97-p3-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "text",
+          "similarity": 0.4663,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 3\n2. Setting Clear Learning Goals\nPROGRESS THROUGH CONSISTENCY\nA learning goal describes what you want to know or be able to do. Clear goals make it"
+        },
+        {
+          "chunk_id": "ee975019dd97-p5-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 5,
+          "type": "text",
+          "similarity": 0.4301,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 5\n4. Planning and Tracking Progress\nA weekly plan turns a broad goal into small actions. It should be realistic and flexible, leaving room for\nrevis"
+        },
+        {
+          "chunk_id": "ee975019dd97-p2-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 2,
+          "type": "table",
+          "similarity": 0.4283,
+          "image_path": null,
+          "snippet": "|Learning activity|Example|Possible benefit|\n|---|---|---|\n|Reading|Read an article or chapter|Build knowledge|\n|Practice|Solve exercises or complete a task|Improve accuracy|\n|Discussion|Explain a top"
+        },
+        {
+          "chunk_id": "ee975019dd97-p3-table-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 3,
+          "type": "table",
+          "similarity": 0.4063,
+          "image_path": null,
+          "snippet": "|Element|Meaning|Example|\n|---|---|---|\n|Specific|Clearly state what you will learn|Learn basic spreadsheet formulas|\n|Measurable|Decide how progress will be checked|Complete 10 practice questions|\n|A"
+        },
+        {
+          "chunk_id": "ee975019dd97-p6-text-0",
+          "filename": "multi_page_learning_sample.pdf",
+          "page": 6,
+          "type": "text",
+          "similarity": 0.3871,
+          "image_path": null,
+          "snippet": "Learning and Personal Growth • Sample document\nPage 6\n5. Review, Improve and Continue\nReview helps turn short-term effort into long-term understanding. Instead of simply rereading\neverything, test you"
+        }
+      ],
+      "status": "success"
+    }
+  ]
+}

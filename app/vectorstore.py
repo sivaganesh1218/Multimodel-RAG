@@ -1,5 +1,6 @@
 import hashlib
 import logging
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -134,12 +135,69 @@ def delete_document(doc_id: str, missing_ok: bool = False) -> int:
 
 # ------------------------------------------------------------------ query
 def search(query: str, k: int, doc_id: str | None = None,
-           doc_type: str | None = None) -> list[tuple[Document, float]]:
-    """Top-k similarity search. Returns (chunk, similarity) with similarity in [0, 1]."""
-    results = vectorstore.similarity_search_with_score(
-        query, k=k, filter=build_filter(doc_id, doc_type))
-    return [(doc, round(1 - distance, 4)) for doc, distance in results]
+           doc_type: str | None = None,
+           timings: dict | None = None) -> list[tuple[Document, float]]:
+    """Top-k similarity search with minimum similarity filtering.
 
+    Returns relevant (chunk, cosine similarity) pairs.
+    """
+
+    t0 = time.perf_counter()
+
+    query_vector = embeddings.embed_query(query)
+
+    t1 = time.perf_counter()
+
+    results = vectorstore.similarity_search_by_vector_with_relevance_scores(
+        query_vector,
+        k=k,
+        filter=build_filter(doc_id, doc_type)
+    )
+
+    t2 = time.perf_counter()
+
+    if timings is not None:
+        timings["embedding_ms"] = round((t1 - t0) * 1000, 1)
+        timings["retrieval_ms"] = round((t2 - t1) * 1000, 1)
+
+    # Convert cosine distance into cosine similarity
+    scored_results = [
+        (doc, 1 - distance)
+        for doc, distance in results
+    ]
+    logger.info(
+        "DEBUG raw_scores=%s",
+        [round(score, 4) for _, score in results]
+    )
+
+    logger.info(
+        "DEBUG similarity_scores=%s",
+        [round(score, 4) for _, score in scored_results]
+    )
+
+    logger.info(
+        "DEBUG configured_threshold=%s",
+        settings.min_similarity
+    )
+
+    
+
+    # Remove chunks below the similarity threshold
+    filtered_results = [
+        (doc, round(score, 4))
+        for doc, score in scored_results
+        if score >= settings.min_similarity
+    ]
+
+    logger.info(
+        "retrieval_filter retrieved=%d retained=%d discarded=%d threshold=%.2f",
+        len(scored_results),
+        len(filtered_results),
+        len(scored_results) - len(filtered_results),
+        settings.min_similarity
+    )
+
+    return filtered_results
 
 def list_documents() -> list[dict]:
     res = vectorstore.get(include=["metadatas"])

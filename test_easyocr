@@ -1,0 +1,26 @@
+import easyocr
+import time
+
+start = time.perf_counter()
+
+# Initialize OCR using CPU
+reader = easyocr.Reader(["en"], gpu=False)
+
+# Extract text from image
+results = reader.readtext(
+    "image.png",
+    detail=1,
+    mag_ratio=3
+)
+
+# Display detected text and confidence
+for bbox, text, confidence in results:
+    print(
+        f"Text: {text} | "
+        f"Confidence: {confidence:.2f}"
+    )
+
+print(
+    f"Total time: "
+    f"{time.perf_counter() - start:.2f} seconds"
+)
